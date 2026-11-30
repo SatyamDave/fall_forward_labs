@@ -6,15 +6,15 @@ Regenerated automatically by `.github/workflows/docs-status.yml` on every merge 
 Narrative docs: [project guide](guide/quant-core-guide.html) ·
 [base status](reports/base-status.md) · [NOW](NOW.md).
 
-Generated from `main` at **9c8ea47 2026-11-29**. Latest CI on `main`: **failure on b6f3e98**.
+Generated from `main` at **083ab0f 2026-11-29**. Latest CI on `main`: **failure on b6f3e98**.
 Paid AI loops: **on**.
 
 ## Open pull requests (11)
 
 | PR | Title | Author | Draft |
 |---|---|---|---|
-| [#138](https://github.com/SatyamDave/fall_forward_labs/pull/138) | Bump rust from `93ce27a` to `ade39a7` in /.devcontainer in the docker group | app/dependabot | no |
-| [#137](https://github.com/SatyamDave/fall_forward_labs/pull/137) | Bump the python group across 1 directory with 6 updates | app/dependabot | no |
+| [#139](https://github.com/SatyamDave/fall_forward_labs/pull/139) | Bump the python group across 1 directory with 7 updates | app/dependabot | no |
+| [#138](https://github.com/SatyamDave/fall_forward_labs/pull/138) | Bump rust from `93ce27a` to `75d26c2` in /.devcontainer in the docker group across 1 directory | app/dependabot | no |
 | [#135](https://github.com/SatyamDave/fall_forward_labs/pull/135) | Bump the actions group across 1 directory with 13 updates | app/dependabot | no |
 | [#131](https://github.com/SatyamDave/fall_forward_labs/pull/131) | Bump the cargo group across 1 directory with 5 updates | app/dependabot | no |
 | [#123](https://github.com/SatyamDave/fall_forward_labs/pull/123) | Bump https://github.com/astral-sh/ruff-pre-commit from v0.16.9 to 0.17.6 in the pre-commit group across 1 directory | app/dependabot | no |
@@ -49,6 +49,7 @@ Paid AI loops: **on**.
 
 | Commit | Date | Subject |
 |---|---|---|
+| `083ab0f` | 2026-11-29 | docs(status): regenerate live status from 9c8ea47 [skip ci] |
 | `9c8ea47` | 2026-11-29 | docs(status): regenerate live status from b13d7cd [skip ci] |
 | `b13d7cd` | 2026-11-29 | docs(status): regenerate live status from df661f3 [skip ci] |
 | `df661f3` | 2026-11-28 | docs(status): regenerate live status from a7ef4e7 [skip ci] |
@@ -60,7 +61,6 @@ Paid AI loops: **on**.
 | `df8a0e7` | 2026-11-26 | docs(status): regenerate live status from 6522210 [skip ci] |
 | `6522210` | 2026-11-26 | docs(status): regenerate live status from ec84b86 [skip ci] |
 | `ec84b86` | 2026-11-26 | docs(status): regenerate live status from f0393c9 [skip ci] |
-| `f0393c9` | 2026-11-25 | docs(status): regenerate live status from f1cf954 [skip ci] |
 
 ## Decisions (ADRs)
 
