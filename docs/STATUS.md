@@ -6,15 +6,14 @@ Regenerated automatically by `.github/workflows/docs-status.yml` on every merge 
 Narrative docs: [project guide](guide/quant-core-guide.html) ·
 [base status](reports/base-status.md) · [NOW](NOW.md).
 
-Generated from `main` at **09e92be 2026-12-06**. Latest CI on `main`: **failure on b6f3e98**.
+Generated from `main` at **1541e25 2026-12-06**. Latest CI on `main`: **failure on b6f3e98**.
 Paid AI loops: **on**.
 
-## Open pull requests (11)
+## Open pull requests (10)
 
 | PR | Title | Author | Draft |
 |---|---|---|---|
 | [#139](https://github.com/SatyamDave/fall_forward_labs/pull/139) | Bump the python group across 1 directory with 7 updates | app/dependabot | no |
-| [#138](https://github.com/SatyamDave/fall_forward_labs/pull/138) | Bump rust from `93ce27a` to `75d26c2` in /.devcontainer in the docker group across 1 directory | app/dependabot | no |
 | [#135](https://github.com/SatyamDave/fall_forward_labs/pull/135) | Bump the actions group across 1 directory with 13 updates | app/dependabot | no |
 | [#131](https://github.com/SatyamDave/fall_forward_labs/pull/131) | Bump the cargo group across 1 directory with 5 updates | app/dependabot | no |
 | [#123](https://github.com/SatyamDave/fall_forward_labs/pull/123) | Bump https://github.com/astral-sh/ruff-pre-commit from v0.16.9 to 0.17.6 in the pre-commit group across 1 directory | app/dependabot | no |
@@ -49,6 +48,7 @@ Paid AI loops: **on**.
 
 | Commit | Date | Subject |
 |---|---|---|
+| `1541e25` | 2026-12-06 | docs(status): regenerate live status from 09e92be [skip ci] |
 | `09e92be` | 2026-12-06 | docs(status): regenerate live status from 11e3b44 [skip ci] |
 | `11e3b44` | 2026-12-05 | docs(status): regenerate live status from d137777 [skip ci] |
 | `d137777` | 2026-12-05 | docs(status): regenerate live status from d16576e [skip ci] |
@@ -60,7 +60,6 @@ Paid AI loops: **on**.
 | `9a64cc7` | 2026-12-02 | docs(status): regenerate live status from 26d9a5e [skip ci] |
 | `26d9a5e` | 2026-12-01 | docs(status): regenerate live status from 812e53b [skip ci] |
 | `812e53b` | 2026-11-30 | docs(status): regenerate live status from c00e11a [skip ci] |
-| `c00e11a` | 2026-11-30 | docs(status): regenerate live status from 012c6c2 [skip ci] |
 
 ## Decisions (ADRs)
 
