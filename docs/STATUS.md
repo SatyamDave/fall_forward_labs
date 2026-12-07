@@ -6,7 +6,7 @@ Regenerated automatically by `.github/workflows/docs-status.yml` on every merge 
 Narrative docs: [project guide](guide/quant-core-guide.html) ·
 [base status](reports/base-status.md) · [NOW](NOW.md).
 
-Generated from `main` at **f3e56e8 2026-12-07**. Latest CI on `main`: **failure on b6f3e98**.
+Generated from `main` at **cd5b376 2026-12-07**. Latest CI on `main`: **failure on b6f3e98**.
 Paid AI loops: **on**.
 
 ## Open pull requests (10)
@@ -48,6 +48,7 @@ Paid AI loops: **on**.
 
 | Commit | Date | Subject |
 |---|---|---|
+| `cd5b376` | 2026-12-07 | docs(status): regenerate live status from f3e56e8 [skip ci] |
 | `f3e56e8` | 2026-12-07 | docs(status): regenerate live status from 5a852af [skip ci] |
 | `5a852af` | 2026-12-06 | docs(status): regenerate live status from 1541e25 [skip ci] |
 | `1541e25` | 2026-12-06 | docs(status): regenerate live status from 09e92be [skip ci] |
@@ -59,7 +60,6 @@ Paid AI loops: **on**.
 | `69b55a7` | 2026-12-04 | docs(status): regenerate live status from 524a5df [skip ci] |
 | `524a5df` | 2026-12-04 | docs(status): regenerate live status from b0c72bc [skip ci] |
 | `b0c72bc` | 2026-12-03 | docs(status): regenerate live status from 9a64cc7 [skip ci] |
-| `9a64cc7` | 2026-12-02 | docs(status): regenerate live status from 26d9a5e [skip ci] |
 
 ## Decisions (ADRs)
 
