@@ -6,17 +6,18 @@ Regenerated automatically by `.github/workflows/docs-status.yml` on every merge 
 Narrative docs: [project guide](guide/quant-core-guide.html) ·
 [base status](reports/base-status.md) · [NOW](NOW.md).
 
-Generated from `main` at **779648a 2026-12-13**. Latest CI on `main`: **failure on b6f3e98**.
+Generated from `main` at **284b683 2026-12-13**. Latest CI on `main`: **failure on b6f3e98**.
 Paid AI loops: **on**.
 
-## Open pull requests (10)
+## Open pull requests (11)
 
 | PR | Title | Author | Draft |
 |---|---|---|---|
-| [#139](https://github.com/SatyamDave/fall_forward_labs/pull/139) | Bump the python group across 1 directory with 7 updates | app/dependabot | no |
+| [#142](https://github.com/SatyamDave/fall_forward_labs/pull/142) | Bump the python group across 1 directory with 8 updates | app/dependabot | no |
+| [#141](https://github.com/SatyamDave/fall_forward_labs/pull/141) | Bump the cargo group across 1 directory with 6 updates | app/dependabot | no |
+| [#140](https://github.com/SatyamDave/fall_forward_labs/pull/140) | Bump rust from `93ce27a` to `e8e9a26` in /.devcontainer in the docker group | app/dependabot | no |
 | [#135](https://github.com/SatyamDave/fall_forward_labs/pull/135) | Bump the actions group across 1 directory with 13 updates | app/dependabot | no |
-| [#131](https://github.com/SatyamDave/fall_forward_labs/pull/131) | Bump the cargo group across 1 directory with 5 updates | app/dependabot | no |
-| [#123](https://github.com/SatyamDave/fall_forward_labs/pull/123) | Bump https://github.com/astral-sh/ruff-pre-commit from v0.16.9 to 0.17.6 in the pre-commit group across 1 directory | app/dependabot | no |
+| [#123](https://github.com/SatyamDave/fall_forward_labs/pull/123) | Bump https://github.com/astral-sh/ruff-pre-commit from v0.16.9 to 0.17.7 in the pre-commit group across 1 directory | app/dependabot | no |
 | [#122](https://github.com/SatyamDave/fall_forward_labs/pull/122) | docs(compliance): Rohit signs off on first asset (SPY) and budget caps | SatyamDave | no |
 | [#120](https://github.com/SatyamDave/fall_forward_labs/pull/120) | Add an experimental dip-reversion rule decider for shadow runs | SatyamDave | no |
 | [#119](https://github.com/SatyamDave/fall_forward_labs/pull/119) | Persist daily risk usage across bridge restarts and lock live runs | SatyamDave | no |
@@ -48,6 +49,7 @@ Paid AI loops: **on**.
 
 | Commit | Date | Subject |
 |---|---|---|
+| `284b683` | 2026-12-13 | docs(status): regenerate live status from 779648a [skip ci] |
 | `779648a` | 2026-12-13 | docs(status): regenerate live status from c7f499c [skip ci] |
 | `c7f499c` | 2026-12-12 | docs(status): regenerate live status from b664874 [skip ci] |
 | `b664874` | 2026-12-11 | docs(status): regenerate live status from ab9ae0f [skip ci] |
@@ -59,7 +61,6 @@ Paid AI loops: **on**.
 | `5f5f10c` | 2026-12-08 | docs(status): regenerate live status from df6f5bd [skip ci] |
 | `df6f5bd` | 2026-12-07 | docs(status): regenerate live status from cd5b376 [skip ci] |
 | `cd5b376` | 2026-12-07 | docs(status): regenerate live status from f3e56e8 [skip ci] |
-| `f3e56e8` | 2026-12-07 | docs(status): regenerate live status from 5a852af [skip ci] |
 
 ## Decisions (ADRs)
 
