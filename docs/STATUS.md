@@ -6,18 +6,17 @@ Regenerated automatically by `.github/workflows/docs-status.yml` on every merge 
 Narrative docs: [project guide](guide/quant-core-guide.html) ·
 [base status](reports/base-status.md) · [NOW](NOW.md).
 
-Generated from `main` at **ed8fdd9 2026-12-20**. Latest CI on `main`: **failure on b6f3e98**.
+Generated from `main` at **2542da1 2026-12-20**. Latest CI on `main`: **failure on b6f3e98**.
 Paid AI loops: **on**.
 
-## Open pull requests (11)
+## Open pull requests (10)
 
 | PR | Title | Author | Draft |
 |---|---|---|---|
 | [#142](https://github.com/SatyamDave/fall_forward_labs/pull/142) | Bump the python group across 1 directory with 8 updates | app/dependabot | no |
 | [#141](https://github.com/SatyamDave/fall_forward_labs/pull/141) | Bump the cargo group across 1 directory with 6 updates | app/dependabot | no |
-| [#140](https://github.com/SatyamDave/fall_forward_labs/pull/140) | Bump rust from `93ce27a` to `e8e9a26` in /.devcontainer in the docker group | app/dependabot | no |
 | [#135](https://github.com/SatyamDave/fall_forward_labs/pull/135) | Bump the actions group across 1 directory with 13 updates | app/dependabot | no |
-| [#123](https://github.com/SatyamDave/fall_forward_labs/pull/123) | Bump https://github.com/astral-sh/ruff-pre-commit from v0.16.9 to 0.17.7 in the pre-commit group across 1 directory | app/dependabot | no |
+| [#123](https://github.com/SatyamDave/fall_forward_labs/pull/123) | Bump https://github.com/astral-sh/ruff-pre-commit from v0.16.9 to 0.17.8 in the pre-commit group across 1 directory | app/dependabot | no |
 | [#122](https://github.com/SatyamDave/fall_forward_labs/pull/122) | docs(compliance): Rohit signs off on first asset (SPY) and budget caps | SatyamDave | no |
 | [#120](https://github.com/SatyamDave/fall_forward_labs/pull/120) | Add an experimental dip-reversion rule decider for shadow runs | SatyamDave | no |
 | [#119](https://github.com/SatyamDave/fall_forward_labs/pull/119) | Persist daily risk usage across bridge restarts and lock live runs | SatyamDave | no |
@@ -49,6 +48,7 @@ Paid AI loops: **on**.
 
 | Commit | Date | Subject |
 |---|---|---|
+| `2542da1` | 2026-12-20 | docs(status): regenerate live status from ed8fdd9 [skip ci] |
 | `ed8fdd9` | 2026-12-20 | docs(status): regenerate live status from 7ef5419 [skip ci] |
 | `7ef5419` | 2026-12-20 | docs(status): regenerate live status from 82366da [skip ci] |
 | `82366da` | 2026-12-20 | docs(status): regenerate live status from 705bd57 [skip ci] |
@@ -60,7 +60,6 @@ Paid AI loops: **on**.
 | `b930ca5` | 2026-12-19 | docs(status): regenerate live status from b2bbaed [skip ci] |
 | `b2bbaed` | 2026-12-18 | docs(status): regenerate live status from 8a07a0e [skip ci] |
 | `8a07a0e` | 2026-12-18 | docs(status): regenerate live status from 911c00a [skip ci] |
-| `911c00a` | 2026-12-18 | docs(status): regenerate live status from 0436e46 [skip ci] |
 
 ## Decisions (ADRs)
 
