@@ -6,13 +6,14 @@ Regenerated automatically by `.github/workflows/docs-status.yml` on every merge 
 Narrative docs: [project guide](guide/quant-core-guide.html) ·
 [base status](reports/base-status.md) · [NOW](NOW.md).
 
-Generated from `main` at **d7d7075 2026-12-27**. Latest CI on `main`: **failure on b6f3e98**.
+Generated from `main` at **e23ec9f 2026-12-27**. Latest CI on `main`: **failure on b6f3e98**.
 Paid AI loops: **on**.
 
-## Open pull requests (10)
+## Open pull requests (11)
 
 | PR | Title | Author | Draft |
 |---|---|---|---|
+| [#143](https://github.com/SatyamDave/fall_forward_labs/pull/143) | Bump rust from `93ce27a` to `ee8a323` in /.devcontainer in the docker group | app/dependabot | no |
 | [#142](https://github.com/SatyamDave/fall_forward_labs/pull/142) | Bump the python group across 1 directory with 8 updates | app/dependabot | no |
 | [#141](https://github.com/SatyamDave/fall_forward_labs/pull/141) | Bump the cargo group across 1 directory with 6 updates | app/dependabot | no |
 | [#135](https://github.com/SatyamDave/fall_forward_labs/pull/135) | Bump the actions group across 1 directory with 13 updates | app/dependabot | no |
@@ -48,6 +49,7 @@ Paid AI loops: **on**.
 
 | Commit | Date | Subject |
 |---|---|---|
+| `e23ec9f` | 2026-12-27 | docs(status): regenerate live status from d7d7075 [skip ci] |
 | `d7d7075` | 2026-12-27 | docs(status): regenerate live status from 728c2f5 [skip ci] |
 | `728c2f5` | 2026-12-27 | docs(status): regenerate live status from d0f9960 [skip ci] |
 | `d0f9960` | 2026-12-26 | docs(status): regenerate live status from 399099c [skip ci] |
@@ -59,7 +61,6 @@ Paid AI loops: **on**.
 | `074bab5` | 2026-12-25 | docs(status): regenerate live status from 8527d97 [skip ci] |
 | `8527d97` | 2026-12-25 | docs(status): regenerate live status from 1daaf23 [skip ci] |
 | `1daaf23` | 2026-12-25 | docs(status): regenerate live status from ddaaefd [skip ci] |
-| `ddaaefd` | 2026-12-24 | docs(status): regenerate live status from e065d8a [skip ci] |
 
 ## Decisions (ADRs)
 
